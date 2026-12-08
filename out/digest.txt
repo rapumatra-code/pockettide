@@ -1,0 +1,15 @@
+🌊 *PocketTide — Solana today (2026-12-08)*
+*Mood: Calm, leaning down*
+Half of the 22 ordinary Solana-ecosystem coins (dollar/wrapped tokens excluded) we track moved at least 1.6% in the last day, and 36% of them rose. Our published rule: under 2% is Calm, 2–5% is Busy, over 5% is Stormy (SOL itself moved -3.4%).
+
+• *SOL, Solana's own coin:* $59.32 (-3.4% today)
+• *How many rose?:* 36% of tracked coins rose
+• *Biggest riser (sized coins):* Starknet +10.2%
+• *Biggest faller (sized coins):* Jupiter -5.8%
+• *What people are searching:* Cash Cat, Bitcoin, Starknet, Pudgy Penguins, Solana
+• *Solana network:* Unknown
+
+*Rose most:* Starknet +10.2%; Render +1.1%; Solv Protocol BTC +0.8%
+*Fell most:* Jupiter -5.8%; Solana -3.4%; SPX6900 -3.2%
+
+Source: live CoinGecko API + Solana public RPC. PocketTide is a news-style summary for learning, not financial advice. Prices can fall as fast as they rise. Never spend money you cannot afford to lose.

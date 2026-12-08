@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PocketTide — Solana today, in plain words (2026-12-08)</title>
+<style>
+:root{--ink:#17242b;--muted:#5b6b73;--paper:#fffaf2;--card:#fff;--line:#e8ddcb;
+--mood:#0e7c66;--mood-bg:#e3f4ee}
+*{box-sizing:border-box} body{margin:0;font:18px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+background:var(--paper);color:var(--ink)}
+main{max-width:880px;margin:0 auto;padding:24px 18px 64px}
+header .kicker{letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--muted)}
+h1{font-size:40px;line-height:1.1;margin:6px 0} h2{font-size:26px;margin:0 0 12px}
+.mood{background:var(--mood-bg);border:2px solid var(--mood);border-radius:20px;padding:22px;margin:20px 0}
+.mood .glyph{font-size:34px;color:var(--mood)} .mood .headline{font-size:38px;font-weight:800;color:var(--mood)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card,.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{margin:0 0 6px;font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.card .big{font-size:22px;font-weight:700;margin:0 0 8px} p{margin:0 0 10px}
+section{margin-top:28px} ul{list-style:none;margin:0;padding:0}
+.movers li{border-top:1px solid var(--line);padding:10px 0} .movers p{color:var(--muted);margin:2px 0 0}
+.coin{display:flex;align-items:center;gap:12px;padding:10px 4px;border-top:1px solid var(--line)}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--mood-bg);color:var(--mood);
+display:grid;place-items:center;font-weight:800;font-size:14px;flex:none}
+.coin-main{flex:1;display:flex;flex-direction:column} .coin-main a{color:inherit;font-weight:700;text-decoration:none}
+small{color:var(--muted)} .coin-nums{text-align:right;display:flex;flex-direction:column}
+.up{color:#0e7c66} .down{color:#b3261e} .tag{background:#eef2f3;border-radius:8px;padding:1px 7px}
+.star{font-size:24px;background:none;border:0;cursor:pointer;color:#b26a00;padding:4px}
+.star.on{color:#e09f00} input[type=search]{width:100%;padding:12px 14px;font-size:17px;
+border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+button.action{background:var(--mood);color:#fff;border:0;border-radius:12px;padding:12px 18px;
+font-size:17px;font-weight:700;cursor:pointer} textarea{width:100%;min-height:180px;font:15px/1.5 monospace;
+border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:10px}
+dt{font-weight:700;margin-top:12px} dd{margin:2px 0 0;color:var(--muted)}
+footer{margin-top:36px;color:var(--muted);font-size:15px;border-top:1px solid var(--line);padding-top:16px}
+@media (prefers-color-scheme:dark){:root{--ink:#eef3f1;--muted:#a7b6ba;--paper:#121a1e;--card:#1a262c;--line:#2c3d44}}
+</style></head><body><main>
+<header><p class="kicker">PocketTide · daily Solana briefing for humans</p>
+<h1>Solana today, in plain words</h1>
+<p>2026-12-08 · Source: live CoinGecko API + Solana public RPC · captured 2026-12-08T03:24:25.690261+00:00</p></header>
+
+<div class="mood" id="mood"><span class="glyph" aria-hidden="true">〰</span>
+<div class="headline">Mood: Calm, leaning down</div>
+<p>Half of the 22 ordinary Solana-ecosystem coins (dollar/wrapped tokens excluded) we track moved at least 1.6% in the last day, and 36% of them rose. Our published rule: under 2% is Calm, 2–5% is Busy, over 5% is Stormy (SOL itself moved -3.4%).</p>
+<p><small>27 dollar/treasury tokens and wrapped/staked copies were
+left out of the mood on purpose — they are designed to track $1 or another coin. Thresholds are published above, not a secret recipe.</small></p></div>
+
+<section id="changed"><h2>What changed today</h2><div class="grid"><article class="card"><h3>SOL, Solana&#x27;s own coin</h3><p class="big">$59.32 (-3.4% today)</p><p>Solana (SOL) moved noticeably down 3.4% in the last day, to $59.32. SOL is what you pay tiny fees with when using Solana apps.</p></article><article class="card"><h3>How many rose?</h3><p class="big">36% of tracked coins rose</p><p>Out of 22 ordinary Solana-ecosystem coins, that share is up over the last day. Near 50% means a mixed day.</p></article><article class="card"><h3>Biggest riser (sized coins)</h3><p class="big">Starknet +10.2%</p><p>Starknet (STRK) moved a lot up 10.2% in the last day, to $0.0581. We only headline coins worth at least $10M in total, so tiny coins can&#x27;t fake a headline.</p></article><article class="card"><h3>Biggest faller (sized coins)</h3><p class="big">Jupiter -5.8%</p><p>Jupiter (JUP) moved noticeably down 5.8% in the last day, to $0.2001.</p></article><article class="card"><h3>What people are searching</h3><p class="big">Cash Cat, Bitcoin, Starknet, Pudgy Penguins, Solana</p><p>Most-searched on CoinGecko right now; in the full trending list, Starknet, Solana also appear in the Solana ecosystem list we track. Popular ≠ safe.</p></article><article class="card"><h3>Solana network</h3><p class="big">Unknown</p><p>We could not reach the Solana network just now; prices above still come from CoinGecko.</p></article></div></section>
+
+<div id="movers"><section class="panel"><h2>Rose the most (sized coins only)</h2><ul class="movers"><li><strong>Starknet +10.2%</strong><p>Starknet (STRK) moved a lot up 10.2% in the last day, to $0.0581.</p></li><li><strong>Render +1.1%</strong><p>Render (RENDER) moved a little up 1.1% in the last day, to $1.08.</p></li><li><strong>Solv Protocol BTC +0.8%</strong><p>Solv Protocol BTC (SOLVBTC) barely moved up 0.8% in the last day, to $46,778.</p></li></ul></section>
+<section class="panel"><h2>Fell the most (sized coins only)</h2><ul class="movers"><li><strong>Jupiter -5.8%</strong><p>Jupiter (JUP) moved noticeably down 5.8% in the last day, to $0.2001.</p></li><li><strong>Solana -3.4%</strong><p>Solana (SOL) moved noticeably down 3.4% in the last day, to $59.32.</p></li><li><strong>SPX6900 -3.2%</strong><p>SPX6900 (SPX) moved noticeably down 3.2% in the last day, to $0.2521.</p></li></ul></section></div>
+
+<section class="panel" id="share"><h2>Share this briefing</h2>
+<p>Copy a short text version and paste it into WhatsApp or Telegram — no link, no sign-up for your friends.</p>
+<button class="action" id="copy">Copy text briefing</button>
+<textarea id="digest" readonly>🌊 *PocketTide — Solana today (2026-12-08)*
+*Mood: Calm, leaning down*
+Half of the 22 ordinary Solana-ecosystem coins (dollar/wrapped tokens excluded) we track moved at least 1.6% in the last day, and 36% of them rose. Our published rule: under 2% is Calm, 2–5% is Busy, over 5% is Stormy (SOL itself moved -3.4%).
+
+• *SOL, Solana&#x27;s own coin:* $59.32 (-3.4% today)
+• *How many rose?:* 36% of tracked coins rose
+• *Biggest riser (sized coins):* Starknet +10.2%
+• *Biggest faller (sized coins):* Jupiter -5.8%
+• *What people are searching:* Cash Cat, Bitcoin, Starknet, Pudgy Penguins, Solana
+• *Solana network:* Unknown
+
+*Rose most:* Starknet +10.2%; Render +1.1%; Solv Protocol BTC +0.8%
+*Fell most:* Jupiter -5.8%; Solana -3.4%; SPX6900 -3.2%
+
+Source: live CoinGecko API + Solana public RPC. PocketTide is a news-style summary for learning, not financial advice. Prices can fall as fast as they rise. Never spend money you cannot afford to lose.
+</textarea></section>
+
+<section class="panel" id="watchlist"><h2>Solana-ecosystem coins</h2>
+<p>Tap ☆ to star coins you care about. Stars are saved <strong>only in this browser</strong>
+(localStorage) — PocketTide has no account and never asks for a wallet or seed phrase.</p>
+<input type="search" id="search" placeholder="Search a coin name…" aria-label="Search coins">
+<label><input type="checkbox" id="only-starred"> Show only my starred coins</label>
+<ul id="coins"><li class="coin" data-id="tether" data-name="tether usdt">
+  <button class="star" data-star="tether" aria-label="Star Tether">☆</button>
+  <span class="avatar" aria-hidden="true">US</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/tether">Tether</a>
+    <small>USDT · size $171.8B <span class="tag">stablecoin · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$0.9993</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="usd-coin" data-name="usdc usdc">
+  <button class="star" data-star="usd-coin" aria-label="Star USDC">☆</button>
+  <span class="avatar" aria-hidden="true">US</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/usd-coin">USDC</a>
+    <small>USDC · size $69.3B <span class="tag">stablecoin · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$0.9997</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="solana" data-name="solana sol">
+  <button class="star" data-star="solana" aria-label="Star Solana">☆</button>
+  <span class="avatar" aria-hidden="true">SO</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/solana">Solana</a>
+    <small>SOL · size $35.2B</small></span>
+  <span class="coin-nums"><strong>$59.32</strong>
+    <small class="down">▼ down 3.4% today</small></span></li><li class="coin" data-id="usds" data-name="usds usds">
+  <button class="star" data-star="usds" aria-label="Star USDS">☆</button>
+  <span class="avatar" aria-hidden="true">US</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/usds">USDS</a>
+    <small>USDS · size $7.2B <span class="tag">stablecoin · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$0.9999</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="chainlink" data-name="chainlink link">
+  <button class="star" data-star="chainlink" aria-label="Star Chainlink">☆</button>
+  <span class="avatar" aria-hidden="true">LI</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/chainlink">Chainlink</a>
+    <small>LINK · size $5.7B</small></span>
+  <span class="coin-nums"><strong>$7.41</strong>
+    <small class="down">▼ down 2.7% today</small></span></li><li class="coin" data-id="wrapped-bitcoin" data-name="wrapped bitcoin wbtc">
+  <button class="star" data-star="wrapped-bitcoin" aria-label="Star Wrapped Bitcoin">☆</button>
+  <span class="avatar" aria-hidden="true">WB</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/wrapped-bitcoin">Wrapped Bitcoin</a>
+    <small>WBTC · size $5.5B <span class="tag">wrapped/staked copy · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$46,900</strong>
+    <small class="down">▼ down 0.3% today</small></span></li><li class="coin" data-id="coinbase-wrapped-btc" data-name="coinbase wrapped btc cbbtc">
+  <button class="star" data-star="coinbase-wrapped-btc" aria-label="Star Coinbase Wrapped BTC">☆</button>
+  <span class="avatar" aria-hidden="true">CB</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/coinbase-wrapped-btc">Coinbase Wrapped BTC</a>
+    <small>CBBTC · size $5.0B <span class="tag">wrapped/staked copy · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$46,879</strong>
+    <small class="down">▼ down 0.3% today</small></span></li><li class="coin" data-id="ethena-usde" data-name="ethena usde usde">
+  <button class="star" data-star="ethena-usde" aria-label="Star Ethena USDe">☆</button>
+  <span class="avatar" aria-hidden="true">US</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/ethena-usde">Ethena USDe</a>
+    <small>USDE · size $4.6B <span class="tag">stablecoin · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$0.9995</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="global-dollar" data-name="global dollar usdg">
+  <button class="star" data-star="global-dollar" aria-label="Star Global Dollar">☆</button>
+  <span class="avatar" aria-hidden="true">US</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/global-dollar">Global Dollar</a>
+    <small>USDG · size $2.5B <span class="tag">stablecoin · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$1.00</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="ondo-us-dollar-yield" data-name="ondo us dollar yield usdy">
+  <button class="star" data-star="ondo-us-dollar-yield" aria-label="Star Ondo US Dollar Yield">☆</button>
+  <span class="avatar" aria-hidden="true">US</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/ondo-us-dollar-yield">Ondo US Dollar Yield</a>
+    <small>USDY · size $2.4B <span class="tag">stablecoin · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$1.16</strong>
+    <small class="up">▲ up 0.1% today</small></span></li><li class="coin" data-id="paypal-usd" data-name="paypal usd pyusd">
+  <button class="star" data-star="paypal-usd" aria-label="Star PayPal USD">☆</button>
+  <span class="avatar" aria-hidden="true">PY</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/paypal-usd">PayPal USD</a>
+    <small>PYUSD · size $2.3B <span class="tag">stablecoin · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$0.9999</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="hashnote-usyc" data-name="circle usyc usyc">
+  <button class="star" data-star="hashnote-usyc" aria-label="Star Circle USYC">☆</button>
+  <span class="avatar" aria-hidden="true">US</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/hashnote-usyc">Circle USYC</a>
+    <small>USYC · size $2.2B</small></span>
+  <span class="coin-nums"><strong>$1.15</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="usd1-wlfi" data-name="usd1 usd1">
+  <button class="star" data-star="usd1-wlfi" aria-label="Star USD1">☆</button>
+  <span class="avatar" aria-hidden="true">US</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/usd1-wlfi">USD1</a>
+    <small>USD1 · size $2.1B <span class="tag">dollar/treasury token · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$0.9988</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="blackrock-usd-institutional-digital-liquidity-fund" data-name="blackrock usd institutional digital liquidity fund buidl">
+  <button class="star" data-star="blackrock-usd-institutional-digital-liquidity-fund" aria-label="Star BlackRock USD Institutional Digital Liquidity Fund">☆</button>
+  <span class="avatar" aria-hidden="true">BU</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/blackrock-usd-institutional-digital-liquidity-fund">BlackRock USD Institutional Digital Liquidity Fund</a>
+    <small>BUIDL · size $1.8B <span class="tag">dollar/treasury token · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$1.00</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="pax-gold" data-name="pax gold paxg">
+  <button class="star" data-star="pax-gold" aria-label="Star PAX Gold">☆</button>
+  <span class="avatar" aria-hidden="true">PA</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/pax-gold">PAX Gold</a>
+    <small>PAXG · size $1.7B <span class="tag">dollar/treasury token · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$3,760</strong>
+    <small class="up">▲ up 0.4% today</small></span></li><li class="coin" data-id="open-usd" data-name="open usd ousd">
+  <button class="star" data-star="open-usd" aria-label="Star Open USD">☆</button>
+  <span class="avatar" aria-hidden="true">OU</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/open-usd">Open USD</a>
+    <small>OUSD · size $1.5B <span class="tag">dollar/treasury token · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$0.9997</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="aave" data-name="aave aave">
+  <button class="star" data-star="aave" aria-label="Star Aave">☆</button>
+  <span class="avatar" aria-hidden="true">AA</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/aave">Aave</a>
+    <small>AAVE · size $1.3B</small></span>
+  <span class="coin-nums"><strong>$85.56</strong>
+    <small class="down">▼ down 1.5% today</small></span></li><li class="coin" data-id="ethena" data-name="ethena ena">
+  <button class="star" data-star="ethena" aria-label="Star Ethena">☆</button>
+  <span class="avatar" aria-hidden="true">EN</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/ethena">Ethena</a>
+    <small>ENA · size $1.2B</small></span>
+  <span class="coin-nums"><strong>$0.0891</strong>
+    <small class="down">▼ down 3.0% today</small></span></li><li class="coin" data-id="ethena-staked-usde" data-name="ethena staked usde susde">
+  <button class="star" data-star="ethena-staked-usde" aria-label="Star Ethena Staked USDe">☆</button>
+  <span class="avatar" aria-hidden="true">SU</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/ethena-staked-usde">Ethena Staked USDe</a>
+    <small>SUSDE · size $991.3M <span class="tag">wrapped/staked copy · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$1.26</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="usdgo" data-name="usdgo usdgo">
+  <button class="star" data-star="usdgo" aria-label="Star USDGO">☆</button>
+  <span class="avatar" aria-hidden="true">US</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/usdgo">USDGO</a>
+    <small>USDGO · size $963.9M <span class="tag">dollar/treasury token · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$0.9999</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="wrapped-solana" data-name="wrapped sol wsol">
+  <button class="star" data-star="wrapped-solana" aria-label="Star Wrapped SOL">☆</button>
+  <span class="avatar" aria-hidden="true">WS</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/wrapped-solana">Wrapped SOL</a>
+    <small>WSOL · size $820.8M <span class="tag">wrapped/staked copy · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$59.40</strong>
+    <small class="down">▼ down 3.3% today</small></span></li><li class="coin" data-id="pump-fun" data-name="pump.fun pump">
+  <button class="star" data-star="pump-fun" aria-label="Star Pump.fun">☆</button>
+  <span class="avatar" aria-hidden="true">PU</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/pump-fun">Pump.fun</a>
+    <small>PUMP · size $816.5M</small></span>
+  <span class="coin-nums"><strong>$0.002330</strong>
+    <small class="down">▼ down 2.9% today</small></span></li><li class="coin" data-id="superstate-short-duration-us-government-securities-fund-ustb" data-name="invesco short duration us government securities fund ustb">
+  <button class="star" data-star="superstate-short-duration-us-government-securities-fund-ustb" aria-label="Star Invesco Short Duration US Government Securities Fund">☆</button>
+  <span class="avatar" aria-hidden="true">US</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/superstate-short-duration-us-government-securities-fund-ustb">Invesco Short Duration US Government Securities Fund</a>
+    <small>USTB · size $792.4M <span class="tag">dollar/treasury token · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$11.30</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="sofiusd" data-name="sofiusd sofid">
+  <button class="star" data-star="sofiusd" aria-label="Star SoFiUSD">☆</button>
+  <span class="avatar" aria-hidden="true">SO</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/sofiusd">SoFiUSD</a>
+    <small>SOFID · size $709.5M <span class="tag">dollar/treasury token · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$0.9992</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="jupiter-exchange-solana" data-name="jupiter jup">
+  <button class="star" data-star="jupiter-exchange-solana" aria-label="Star Jupiter">☆</button>
+  <span class="avatar" aria-hidden="true">JU</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/jupiter-exchange-solana">Jupiter</a>
+    <small>JUP · size $664.2M</small></span>
+  <span class="coin-nums"><strong>$0.2001</strong>
+    <small class="down">▼ down 5.8% today</small></span></li><li class="coin" data-id="janus-henderson-anemoy-aaa-clo-fund" data-name="janus henderson anemoy aaa clo fund jaaa">
+  <button class="star" data-star="janus-henderson-anemoy-aaa-clo-fund" aria-label="Star Janus Henderson Anemoy AAA CLO Fund">☆</button>
+  <span class="avatar" aria-hidden="true">JA</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/janus-henderson-anemoy-aaa-clo-fund">Janus Henderson Anemoy AAA CLO Fund</a>
+    <small>JAAA · size $613.4M</small></span>
+  <span class="coin-nums"><strong>$1.06</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="render-token" data-name="render render">
+  <button class="star" data-star="render-token" aria-label="Star Render">☆</button>
+  <span class="avatar" aria-hidden="true">RE</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/render-token">Render</a>
+    <small>RENDER · size $601.4M</small></span>
+  <span class="coin-nums"><strong>$1.08</strong>
+    <small class="up">▲ up 1.1% today</small></span></li><li class="coin" data-id="syrupusdc" data-name="syrupusdc syrupusdc">
+  <button class="star" data-star="syrupusdc" aria-label="Star syrupUSDC">☆</button>
+  <span class="avatar" aria-hidden="true">SY</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/syrupusdc">syrupUSDC</a>
+    <small>SYRUPUSDC · size $600.3M <span class="tag">dollar/treasury token · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$1.20</strong>
+    <small class="up">▲ up 0.1% today</small></span></li><li class="coin" data-id="jito-staked-sol" data-name="jito staked sol jitosol">
+  <button class="star" data-star="jito-staked-sol" aria-label="Star Jito Staked SOL">☆</button>
+  <span class="avatar" aria-hidden="true">JI</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/jito-staked-sol">Jito Staked SOL</a>
+    <small>JITOSOL · size $595.3M <span class="tag">wrapped/staked copy · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$77.85</strong>
+    <small class="down">▼ down 3.2% today</small></span></li><li class="coin" data-id="jupiter-perpetuals-liquidity-provider-token" data-name="jupiter perpetuals liquidity provider token jlp">
+  <button class="star" data-star="jupiter-perpetuals-liquidity-provider-token" aria-label="Star Jupiter Perpetuals Liquidity Provider Token">☆</button>
+  <span class="avatar" aria-hidden="true">JL</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/jupiter-perpetuals-liquidity-provider-token">Jupiter Perpetuals Liquidity Provider Token</a>
+    <small>JLP · size $579.1M</small></span>
+  <span class="coin-nums"><strong>$3.27</strong>
+    <small class="down">▼ down 1.8% today</small></span></li><li class="coin" data-id="binance-staked-sol" data-name="binance staked sol bnsol">
+  <button class="star" data-star="binance-staked-sol" aria-label="Star Binance Staked SOL">☆</button>
+  <span class="avatar" aria-hidden="true">BN</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/binance-staked-sol">Binance Staked SOL</a>
+    <small>BNSOL · size $526.3M <span class="tag">wrapped/staked copy · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$67.61</strong>
+    <small class="down">▼ down 3.5% today</small></span></li><li class="coin" data-id="injective-protocol" data-name="injective inj">
+  <button class="star" data-star="injective-protocol" aria-label="Star Injective">☆</button>
+  <span class="avatar" aria-hidden="true">IN</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/injective-protocol">Injective</a>
+    <small>INJ · size $525.5M</small></span>
+  <span class="coin-nums"><strong>$5.25</strong>
+    <small class="down">▼ down 0.7% today</small></span></li><li class="coin" data-id="euro-coin" data-name="eurc eurc">
+  <button class="star" data-star="euro-coin" aria-label="Star EURC">☆</button>
+  <span class="avatar" aria-hidden="true">EU</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/euro-coin">EURC</a>
+    <small>EURC · size $509.7M</small></span>
+  <span class="coin-nums"><strong>$1.09</strong>
+    <small class="up">▲ up 0.4% today</small></span></li><li class="coin" data-id="starknet" data-name="starknet strk">
+  <button class="star" data-star="starknet" aria-label="Star Starknet">☆</button>
+  <span class="avatar" aria-hidden="true">ST</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/starknet">Starknet</a>
+    <small>STRK · size $458.1M</small></span>
+  <span class="coin-nums"><strong>$0.0581</strong>
+    <small class="up">▲ up 10.2% today</small></span></li><li class="coin" data-id="pancakeswap-token" data-name="pancakeswap cake">
+  <button class="star" data-star="pancakeswap-token" aria-label="Star PancakeSwap">☆</button>
+  <span class="avatar" aria-hidden="true">CA</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/pancakeswap-token">PancakeSwap</a>
+    <small>CAKE · size $418.2M</small></span>
+  <span class="coin-nums"><strong>$1.32</strong>
+    <small class="down">▼ down 2.4% today</small></span></li><li class="coin" data-id="payfi-strategy-token-usdc" data-name="payfi strategy token usdc pstusdc">
+  <button class="star" data-star="payfi-strategy-token-usdc" aria-label="Star PayFi Strategy Token USDC">☆</button>
+  <span class="avatar" aria-hidden="true">PS</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/payfi-strategy-token-usdc">PayFi Strategy Token USDC</a>
+    <small>PSTUSDC · size $407.1M <span class="tag">dollar/treasury token · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$1.15</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="susdai" data-name="staked usdai susdai">
+  <button class="star" data-star="susdai" aria-label="Star Staked USDai">☆</button>
+  <span class="avatar" aria-hidden="true">SU</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/susdai">Staked USDai</a>
+    <small>SUSDAI · size $399.7M <span class="tag">dollar/treasury token · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$1.13</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="ignition-fbtc" data-name="function fbtc fbtc">
+  <button class="star" data-star="ignition-fbtc" aria-label="Star Function FBTC">☆</button>
+  <span class="avatar" aria-hidden="true">FB</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/ignition-fbtc">Function FBTC</a>
+    <small>FBTC · size $383.0M</small></span>
+  <span class="coin-nums"><strong>$46,853</strong>
+    <small class="down">▼ down 0.3% today</small></span></li><li class="coin" data-id="hastra-prime" data-name="hastra prime prime">
+  <button class="star" data-star="hastra-prime" aria-label="Star Hastra PRIME">☆</button>
+  <span class="avatar" aria-hidden="true">PR</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/hastra-prime">Hastra PRIME</a>
+    <small>PRIME · size $336.4M</small></span>
+  <span class="coin-nums"><strong>$1.07</strong>
+    <small class="up">▲ up 0.1% today</small></span></li><li class="coin" data-id="raydium" data-name="raydium ray">
+  <button class="star" data-star="raydium" aria-label="Star Raydium">☆</button>
+  <span class="avatar" aria-hidden="true">RA</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/raydium">Raydium</a>
+    <small>RAY · size $322.6M</small></span>
+  <span class="coin-nums"><strong>$1.20</strong>
+    <small class="down">▼ down 2.9% today</small></span></li><li class="coin" data-id="pyth-network" data-name="pyth network pyth">
+  <button class="star" data-star="pyth-network" aria-label="Star Pyth Network">☆</button>
+  <span class="avatar" aria-hidden="true">PY</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/pyth-network">Pyth Network</a>
+    <small>PYTH · size $321.5M</small></span>
+  <span class="coin-nums"><strong>$0.0408</strong>
+    <small class="down">▼ down 2.7% today</small></span></li><li class="coin" data-id="usdtb" data-name="usdtb usdtb">
+  <button class="star" data-star="usdtb" aria-label="Star USDtb">☆</button>
+  <span class="avatar" aria-hidden="true">US</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/usdtb">USDtb</a>
+    <small>USDTB · size $319.0M <span class="tag">stablecoin · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$0.9996</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="ousg" data-name="ondo short-term u.s. government bond fund ousg">
+  <button class="star" data-star="ousg" aria-label="Star Ondo Short-Term U.S. Government Bond Fund">☆</button>
+  <span class="avatar" aria-hidden="true">OU</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/ousg">Ondo Short-Term U.S. Government Bond Fund</a>
+    <small>OUSG · size $308.5M</small></span>
+  <span class="coin-nums"><strong>$118</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="re-protocol-reusd" data-name="re protocol reusd reusd">
+  <button class="star" data-star="re-protocol-reusd" aria-label="Star Re Protocol reUSD">☆</button>
+  <span class="avatar" aria-hidden="true">RE</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/re-protocol-reusd">Re Protocol reUSD</a>
+    <small>REUSD · size $308.4M <span class="tag">dollar/treasury token · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$1.12</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="jupiter-staked-sol" data-name="jupiter staked sol jupsol">
+  <button class="star" data-star="jupiter-staked-sol" aria-label="Star Jupiter Staked SOL">☆</button>
+  <span class="avatar" aria-hidden="true">JU</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/jupiter-staked-sol">Jupiter Staked SOL</a>
+    <small>JUPSOL · size $279.1M <span class="tag">wrapped/staked copy · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$72.36</strong>
+    <small class="down">▼ down 3.8% today</small></span></li><li class="coin" data-id="solv-btc" data-name="solv protocol btc solvbtc">
+  <button class="star" data-star="solv-btc" aria-label="Star Solv Protocol BTC">☆</button>
+  <span class="avatar" aria-hidden="true">SO</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/solv-btc">Solv Protocol BTC</a>
+    <small>SOLVBTC · size $274.0M</small></span>
+  <span class="coin-nums"><strong>$46,778</strong>
+    <small class="up">▲ up 0.8% today</small></span></li><li class="coin" data-id="apxusd" data-name="apxusd apxusd">
+  <button class="star" data-star="apxusd" aria-label="Star apxUSD">☆</button>
+  <span class="avatar" aria-hidden="true">AP</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/apxusd">apxUSD</a>
+    <small>APXUSD · size $251.7M <span class="tag">stablecoin · left out of mood</span></small></span>
+  <span class="coin-nums"><strong>$0.9033</strong>
+    <small class="up">▲ up 3.5% today</small></span></li><li class="coin" data-id="onyc" data-name="onre tokenized reinsurance onyc">
+  <button class="star" data-star="onyc" aria-label="Star OnRe Tokenized Reinsurance">☆</button>
+  <span class="avatar" aria-hidden="true">ON</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/onyc">OnRe Tokenized Reinsurance</a>
+    <small>ONYC · size $247.5M</small></span>
+  <span class="coin-nums"><strong>$1.17</strong>
+    <small class="flat">● flat 0.0% today</small></span></li><li class="coin" data-id="spx6900" data-name="spx6900 spx">
+  <button class="star" data-star="spx6900" aria-label="Star SPX6900">☆</button>
+  <span class="avatar" aria-hidden="true">SP</span>
+  <span class="coin-main"><a href="https://www.coingecko.com/en/coins/spx6900">SPX6900</a>
+    <small>SPX · size $234.7M</small></span>
+  <span class="coin-nums"><strong>$0.2521</strong>
+    <small class="down">▼ down 3.2% today</small></span></li></ul></section>
+
+<section class="panel" id="glossary"><h2>Words we used, explained</h2><dl><dt>24h change</dt><dd>How much a price moved in the last day, in percent. +5% means something worth $100 yesterday is worth about $105 now.</dd><dt>Market cap</dt><dd>Price × number of coins in circulation. A rough size measure — bigger usually means more people hold and trade it.</dd><dt>Stablecoin</dt><dd>A coin designed to stay worth about US$1. PocketTide leaves stablecoins out of the mood and movers, because they are built not to move.</dd><dt>Trending</dt><dd>Coins people searched for most on CoinGecko recently. Popular does not mean good or safe — it just means noticed.</dd><dt>Epoch / slot</dt><dd>Solana&#x27;s clock. A slot is a short turn (~0.4s) for adding transactions; an epoch is a longer chapter of 432,000 slots.</dd><dt>Watchlist</dt><dd>Coins you starred. Stored only on your own device — PocketTide has no account and never asks for a wallet.</dd></dl></section>
+
+<footer><p>PocketTide is a news-style summary for learning, not financial advice. Prices can fall as fast as they rise. Never spend money you cannot afford to lose.</p>
+<p>Data: CoinGecko (solana-ecosystem markets + trending) and Solana public RPC heartbeat.
+PocketTide is read-only: it cannot move money and will never ask you to connect a wallet.</p></footer>
+</main>
+<script>
+const KEY="pockettide-watchlist";
+const load=()=>{try{return new Set(JSON.parse(localStorage.getItem(KEY)||"[]"))}catch(e){return new Set()}};
+let starred=load();
+function paint(){document.querySelectorAll("[data-star]").forEach(btn=>{
+  const on=starred.has(btn.dataset.star);btn.textContent=on?"★":"☆";btn.classList.toggle("on",on);});
+  const q=document.getElementById("search").value.toLowerCase();
+  const only=document.getElementById("only-starred").checked;
+  document.querySelectorAll(".coin").forEach(row=>{
+    row.style.display=(!q||row.dataset.name.includes(q))&&(!only||starred.has(row.dataset.id))?"":"none";});}
+document.querySelectorAll("[data-star]").forEach(btn=>btn.addEventListener("click",()=>{
+  starred.has(btn.dataset.star)?starred.delete(btn.dataset.star):starred.add(btn.dataset.star);
+  localStorage.setItem(KEY,JSON.stringify([...starred]));paint();}));
+document.getElementById("search").addEventListener("input",paint);
+document.getElementById("only-starred").addEventListener("change",paint);
+document.getElementById("copy").addEventListener("click",async()=>{
+  const box=document.getElementById("digest");
+  try{await navigator.clipboard.writeText(box.value);}catch(e){box.select();document.execCommand("copy");}
+  document.getElementById("copy").textContent="Copied ✓ paste it anywhere";});
+paint();
+</script></body></html>
